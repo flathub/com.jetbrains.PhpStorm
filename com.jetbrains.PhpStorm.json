@@ -97,9 +97,9 @@
                 {
                     "type": "extra-data",
                     "filename": "phpstorm.tar.gz",
-                    "url": "https://download.jetbrains.com/webide/PhpStorm-2026.3.1.tar.gz",
-                    "sha256": "4529210ca070c3f6c94a58a3a922b5c41aad7f0e85e4a1a5fb9c5bb580a7b570",
-                    "size": 1282235960,
+                    "url": "https://download.jetbrains.com/webide/PhpStorm-2026.3.2.tar.gz",
+                    "sha256": "d6ef646c13feda6291f8e10dc4fd9126951c1a661063191bc66cf18913cfa3ed",
+                    "size": 1320678238,
                     "only-arches": [
                         "x86_64"
                     ],
@@ -112,9 +112,9 @@
                 {
                     "type": "extra-data",
                     "filename": "phpstorm.tar.gz",
-                    "url": "https://download.jetbrains.com/webide/PhpStorm-2026.3.1-aarch64.tar.gz",
-                    "sha256": "54ccc28d2b4f9e0eac375a9e29ddb009cff117b49132adba8808ba1d3e10dcf0",
-                    "size": 1295976272,
+                    "url": "https://download.jetbrains.com/webide/PhpStorm-2026.3.2-aarch64.tar.gz",
+                    "sha256": "af624201dc3a59b38e9e243bb8755c0d5f2d270fda8df72196ff22de590733db",
+                    "size": 1333735946,
                     "only-arches": [
                         "aarch64"
                     ],
